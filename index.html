@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f3ec">
+  <title>Arts & Crafts | Menü Rehberi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Arts & Crafts ana sayfa"><span class="brand-mark">A<span>&</span>C</span><span class="brand-name">ARTS & CRAFTS<small>KITCHEN · BAR</small></span></a>
+    <button class="lang" type="button" aria-label="Dil: Türkçe">TR <span>⌄</span></button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">MASA REHBERİ</p>
+      <h1>Menüyü keşfedin<span>.</span></h1>
+      <p class="intro">Yemeklerimizin içeriklerini ve şaraplarımızın üzüm çeşitlerini keşfedin.</p>
+      <div class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Yemek, şarap veya üzüm ara..." aria-label="Menüde ara"></div>
+    </section>
+
+    <nav class="tabs" aria-label="Menü kategorileri">
+      <button class="tab active" data-section="wines">Şaraplar <span id="wine-count">0</span></button>
+      <button class="tab" data-section="food">Yemekler <span id="food-count">0</span></button>
+    </nav>
+    <section class="filters" id="filters" aria-label="Şarap türü filtreleri"></section>
+    <section class="results-head"><div class="add-wine-row">
+  <button id="show-wine-form" class="add-wine-button" type="button">+ Şarap Ekle</button>
+</div>
+
+<form id="wine-form" class="wine-form" hidden>
+  <input name="name" placeholder="Şarap adı" required>
+  <select name="type" required>
+    <option value="">Kategori seç</option>
+    <option value="Kırmızı">Kırmızı</option>
+    <option value="Beyaz">Beyaz</option>
+    <option value="Roze">Roze</option>
+    <option value="Köpüklü">Köpüklü</option>
+    <option value="Şampanya">Şampanya</option>
+  </select>
+  <input name="producer" placeholder="Üretici">
+  <input name="region" placeholder="Yöre / Bölge">
+  <input name="grapes" placeholder="Üzüm çeşitleri (virgülle ayır)">
+  <input name="serving" placeholder="Sunum bilgisi (isteğe bağlı, ör. Kadehte)">
+  <button type="submit">Kaydet</button>
+</form><div><p class="eyebrow" id="section-eyebrow">ŞARAP REHBERİ</p><h2 id="section-title">Şaraplar</h2></div><span id="result-count" class="result-count"></span></section>
+    <section id="cards" class="cards" aria-live="polite"></section>
+    <p id="empty" class="empty" hidden>Aramanızla eşleşen bir sonuç bulamadık.</p>
+  </main>
+
+  <footer><span class="footer-mark">A&C</span><span>Güzel yemek, güzel sohbet.</span><span class="footer-note">Arts & Crafts Kitchen · Bar</span></footer>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

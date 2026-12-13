@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{--ink:#28251f;--muted:#777267;--cream:#f7f3ec;--paper:#fffdf9;--line:#e8e1d7;--wine:#713d3c;--gold:#b38b54;--sage:#77846c}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:'DM Sans',sans-serif}.topbar{height:78px;max-width:1120px;margin:auto;padding:0 28px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:11px;color:inherit;text-decoration:none}.brand-mark{font-family:'Playfair Display',serif;font-size:25px;font-weight:700;letter-spacing:-2px;color:var(--wine)}.brand-mark span{font-size:14px;color:var(--gold);margin:0 2px}.brand-name{font-size:10px;font-weight:700;letter-spacing:1.8px}.brand-name small{display:block;margin-top:4px;font-size:8px;font-weight:500;letter-spacing:2.2px;color:var(--muted)}.lang{background:none;border:0;color:var(--ink);font:600 11px 'DM Sans';letter-spacing:1px}.lang span{color:var(--muted);margin-left:5px}main{max-width:920px;margin:auto;padding:0 28px}.hero{text-align:center;padding:76px 0 42px}.eyebrow{margin:0 0 10px;font-size:10px;font-weight:700;letter-spacing:2px;color:var(--gold)}h1,h2{font-family:'Playfair Display',serif;font-weight:500}h1{font-size:clamp(40px,7vw,64px);letter-spacing:-1.7px;margin:0}h1 span{color:var(--wine)}.intro{font-size:14px;color:var(--muted);margin:14px 0 28px}.search-wrap{max-width:470px;margin:auto;height:48px;background:var(--paper);border:1px solid var(--line);display:flex;align-items:center;padding:0 15px;gap:10px;border-radius:4px;color:var(--muted)}.search-wrap>span{font-size:25px;line-height:1;transform:rotate(-20deg)}.search-wrap input{width:100%;border:0;outline:0;background:transparent;font:13px 'DM Sans';color:var(--ink)}.tabs{display:flex;justify-content:center;gap:35px;border-bottom:1px solid var(--line)}.tab{background:none;border:0;padding:15px 5px 13px;font:600 13px 'DM Sans';color:var(--muted);cursor:pointer;position:relative}.tab.active{color:var(--wine)}.tab.active:after{content:'';position:absolute;bottom:-1px;left:0;right:0;height:2px;background:var(--wine)}.tab span{font-size:10px;margin-left:5px;color:#a39c91}.filters{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;padding:22px 0 8px}.filter{border:1px solid var(--line);background:transparent;border-radius:99px;padding:8px 14px;font:500 11px 'DM Sans';color:var(--muted);cursor:pointer}.filter.active{background:var(--wine);border-color:var(--wine);color:#fff}.results-head{margin:25px 0 17px;display:flex;align-items:end;justify-content:space-between}.results-head h2{font-size:29px;margin:0}.results-head .eyebrow{margin-bottom:4px}.result-count{font-size:11px;color:var(--muted);padding-bottom:5px}.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{background:var(--paper);border:1px solid var(--line);padding:22px 23px;border-radius:4px;min-height:190px;display:flex;flex-direction:column}.card-top{display:flex;justify-content:space-between;gap:12px;align-items:start}.type{font-size:9px;letter-spacing:1.3px;font-weight:700;text-transform:uppercase;color:var(--wine)}.origin{font-size:10px;color:var(--muted);text-align:right}.card h3{font:600 21px 'Playfair Display',serif;margin:11px 0 6px}.producer{font-size:11px;color:var(--muted);margin:0}.grapes{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:14px 0 0}.grape-label{font-size:9px;color:var(--muted);margin-right:3px}.grape{font-size:10px;color:var(--wine);background:#f4ece8;padding:5px 8px;border-radius:2px}.description{font-size:12px;line-height:1.6;color:#615d55;margin:14px 0 0}.food-card{min-height:150px}.food-card h3{margin-top:12px}.food-details{font-size:12px;color:#615d55;line-height:1.6;margin:8px 0 0}.empty{text-align:center;color:var(--muted);padding:50px 10px;font-size:13px}footer{max-width:920px;margin:65px auto 0;padding:23px 28px 28px;border-top:1px solid var(--line);display:flex;align-items:center;gap:12px;color:var(--muted);font-size:11px}.footer-mark{font:600 18px 'Playfair Display';color:var(--wine)}.footer-note{margin-left:auto;font-size:10px;letter-spacing:.5px}
+@media(max-width:620px){.topbar{height:66px;padding:0 20px}main{padding:0 20px}.hero{padding:58px 0 35px}.intro{max-width:300px;margin:12px auto 23px;line-height:1.6}.cards{grid-template-columns:1fr;gap:10px}.card{padding:19px}.filters{justify-content:flex-start}.results-head{margin-top:20px}footer{margin-top:45px;padding:20px;flex-wrap:wrap}.footer-note{width:100%;margin:0 0 0 30px}}
+.add-wine-row {
+  display: flex;
+  justify-content: flex-end;
+  margin: 18px 0 8px;
+}
+
+.add-wine-button,
+.wine-form button {
+  border: 0;
+  border-radius: 4px;
+  background: var(--wine);
+  color: white;
+  padding: 11px 16px;
+  font: 600 12px 'DM Sans', sans-serif;
+  cursor: pointer;
+}
+
+.wine-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 12px 0 24px;
+  padding: 16px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+}
+
+.wine-form[hidden] {
+  display: none;
+}
+
+.wine-form input,
+.wine-form select {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  background: white;
+  padding: 11px;
+  font: 12px 'DM Sans', sans-serif;
+}
+
+@media (max-width: 620px) {
+  .wine-form {
+    grid-template-columns: 1fr;
+  }
+}
